@@ -1,3 +1,3 @@
-module git.mstar.dev/mstar/traefik-iocaine-middleware
+module github.com/mstarongithub/traefik-iocaine-middleware
 
 go 1.24.5
